@@ -5,17 +5,16 @@ edition = "2024"
 license = "GPL-3.0-or-later"
 description = "DmiTui"
 readme = "README.md"
-homepage = "https://github.com/pythops/dmitui"
 repository = "https://github.com/pythops/dmitui"
 
 [dependencies]
-ratatui = "0.30"
-crossterm = "0.29"
+ratatui = { version = "0.30", default-features = false, features = [
+    "crossterm",
+] }
 anyhow = "1"
-clap = { version = "4", features = ["derive", "cargo"] }
 libc = "0.2"
 uuid = "1"
-strum = { version = "0.27.2", features = ["derive"] }
+strum = { version = "0.28.0", features = ["derive"] }
 
 [profile.release]
 lto = "fat"
