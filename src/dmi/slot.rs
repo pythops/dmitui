@@ -1,6 +1,6 @@
 // SMBIOS Type 9 (System Slots). Spec reference: DSP0134 §7.10.
 
-use crossterm::event::{KeyCode, KeyEvent};
+use ratatui::crossterm::event::{KeyCode, KeyEvent};
 use ratatui::{
     Frame,
     layout::{Constraint, Direction, Layout, Margin, Rect},

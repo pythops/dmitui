@@ -25,10 +25,9 @@ use crate::dmi::memory::{Memory, MemoryDevice, PhysicalMemoryArray};
 use crate::dmi::processor::{Processor, Processors};
 use crate::dmi::slot::{Slot, Slots};
 use crate::dmi::system::System;
-
-use crossterm::event::{KeyCode, KeyEvent};
 use ratatui::{
     Frame,
+    crossterm::event::{KeyCode, KeyEvent},
     layout::{Alignment, Constraint, Direction, Layout},
     style::{Style, Stylize},
     text::{Line, Span},
