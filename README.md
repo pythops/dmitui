@@ -57,6 +57,12 @@ sudo dmitui
 - [x] Memory Device (type 17)
 - [x] Portable Battery (type 22)
 
+## 🤝 Contributing
+
+- Strict No LLM.
+- Only submit a pull request after having a prior issue or discussion.
+- Keep PRs small and focused.
+
 ## ⚖️ License
 
 GNU General Public License v3.0 or later
